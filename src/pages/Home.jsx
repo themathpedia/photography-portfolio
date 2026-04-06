@@ -1,9 +1,9 @@
 import GalleryGrid from '../components/GalleryGrid';
 
-import img5 from '../assets/1.jpg';
-import img6 from '../assets/2.jpg';
-import img7 from '../assets/3.jpg';
-import img8 from '../assets/4.jpg';
+import img5 from '../assets/1.JPG';
+import img6 from '../assets/2.JPG';
+import img7 from '../assets/3.JPG';
+import img8 from '../assets/4.JPG';
 
 const FEATURED_PHOTOS = [
   { id: 5, src: img5, alt: "Rugged Mountain Peaks" },
